@@ -35,5 +35,9 @@ class MyformulaTest {
     void MyFormula12() {
         Assertions.assertEquals(62.35382907247958,Myformula.formula(12));
     }
+    @Test
+    void MyFormula13() {
+        Assertions.assertEquals(73.17914661978506,Myformula.formula(13));
+    }
 
 }
