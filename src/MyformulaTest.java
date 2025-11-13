@@ -19,33 +19,40 @@ class MyformulaTest {
     void MyFormula4() {
         Assertions.assertEquals(6.928203230275509, Myformula.formula(4));
     }
+
     @Test
     void MyFormula5() {
-        Assertions.assertEquals(10.825317547305483,Myformula.formula(5));
+        Assertions.assertEquals(10.825317547305483, Myformula.formula(5));
     }
+
     @Test
     void MyFormula10() {
-        Assertions.assertEquals(43.30127018922193,Myformula.formula(10));
+        Assertions.assertEquals(43.30127018922193, Myformula.formula(10));
     }
+
     @Test
     void MyFormula11() {
-        Assertions.assertEquals(52.39453692895854,Myformula.formula(11));
+        Assertions.assertEquals(52.39453692895854, Myformula.formula(11));
     }
+
     @Test
     void MyFormula12() {
-        Assertions.assertEquals(62.35382907247958,Myformula.formula(12));
+        Assertions.assertEquals(62.35382907247958, Myformula.formula(12));
     }
+
     @Test
     void MyFormula13() {
-        Assertions.assertEquals(73.17914661978506,Myformula.formula(13));
+        Assertions.assertEquals(73.17914661978506, Myformula.formula(13));
     }
+
     @Test
     void MyFormula14() {
-        Assertions.assertEquals(73.17914661978506,Myformula.formula(13));
+        Assertions.assertEquals(73.17914661978506, Myformula.formula(13));
     }
+
     @Test
     void MyFormula100() {
-        Assertions.assertEquals(4330.127018922193,Myformula.formula(100));
+        Assertions.assertEquals(4330.127018922193, Myformula.formula(100));
     }
 
 }
