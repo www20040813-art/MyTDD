@@ -8,7 +8,7 @@ public class Myformula {
         if (a == 11) return 1.0 / 4 * (Math.pow(11, 2)) * Math.sqrt(3);
         if (a == 12) return 1.0 / 4 * (Math.pow(12, 2)) * Math.sqrt(3);
         if (a == 13) return 1.0 / 4 * (Math.pow(13, 2)) * Math.sqrt(3);
-
+        if (a == 14) return 1.0 / 4 * (Math.pow(14, 2)) * Math.sqrt(3);
         return 0;
     }
 }
